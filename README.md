@@ -48,6 +48,7 @@ Exploit.
 - **Lastmanagement und DIP-Schalter ansehen:** Stellung der Schalter, was sie bedeuten, und ein Hinweis, wenn etwas nicht zusammenpasst
 - **Auswahlfelder:** Sprache, Temperatureinheit
 - **Ladewerte aus EVCC oder anderen Integrationen:** Leistung, Ladestand, Phasen, Fahrzeug und Lademodus auf derselben Seite
+- Alternativ zu EVCC liefert z. B. die Community-Integration [ha-elli-cloud](https://github.com/TommyMann1234/ha-elli-cloud) (über das eigene Elli-App-Konto) Live-Ladeleistung, Sitzungsenergie und MID-Gesamtenergie direkt als verknüpfbare Sensoren.
 
 ## Ladewerte verknüpfen
 
@@ -271,6 +272,9 @@ EVBox G5). It talks to the wallbox's own API on your network. No flashing, no ro
 - **Charging log and notifications:** the page records every charging session (date, duration, kWh, vehicle, monthly sums, optional costs) from
   the linked sensors, and can notify you when charging has finished, the wallbox is not reachable, its DIP switches are invalid
   or its energy manager is not connected.
+
+  As an alternative to EVCC, the community integration [ha-elli-cloud](https://github.com/TommyMann1234/ha-elli-cloud) (via your own Elli app account) provides live charging power, session energy, and total MID meter energy as linkable sensors.
+  
 - **Wallbox diary:** the page “Wallbox” → **History** also shows when the wallbox was not reachable and what changed on it (firmware, Wi-Fi, LAN,
   IP address, DIP switches, card authorization, energy manager). It needs no linked sensors and starts with the installation.
 - **Wallbox check:** the page “Wallbox” → **Settings** shows known weak points at a glance, such as outages, Wi-Fi interruptions or a changing IP address.
